@@ -1,0 +1,50 @@
+diff -Naur args4j-2.0.16.orig/args4j/pom.xml args4j-2.0.16/args4j/pom.xml
+--- args4j-2.0.16.orig/args4j/pom.xml	2009-09-04 02:27:09.000000000 +0200
++++ args4j-2.0.16/args4j/pom.xml	2011-06-13 18:51:15.000000000 +0200
+@@ -8,7 +8,8 @@
+   </parent>
+   <artifactId>args4j</artifactId>
+   <name>args4j</name>
+-  
++  <packaging>bundle</packaging>
++
+   <build>
+     <sourceDirectory>src</sourceDirectory>
+     <testSourceDirectory>test</testSourceDirectory>
+@@ -29,6 +30,13 @@
+         </includes>
+       </testResource>
+     </testResources>
++    <plugins>
++      <plugin>
++        <groupId>org.apache.felix</groupId>
++        <artifactId>maven-bundle-plugin</artifactId>
++        <extensions>true</extensions>
++      </plugin>
++    </plugins>
+   </build>
+   <dependencies>
+     <dependency>
+diff -Naur args4j-2.0.16.orig/args4j-tools/pom.xml args4j-2.0.16/args4j-tools/pom.xml
+--- args4j-2.0.16.orig/args4j-tools/pom.xml	2011-06-13 18:53:04.000000000 +0200
++++ args4j-2.0.16/args4j-tools/pom.xml	2011-06-13 18:52:27.000000000 +0200
+@@ -10,6 +10,7 @@
+   <artifactId>args4j-tools</artifactId>
+   <name>args4j-tools</name>
+   <description>development-time tool for generating additional artifacits</description>
++  <packaging>bundle</packaging>
+ 
+   <build>
+     <sourceDirectory>src</sourceDirectory>
+@@ -35,6 +36,11 @@
+           </archive>
+         </configuration>
+       </plugin>
++      <plugin>
++        <groupId>org.apache.felix</groupId>
++        <artifactId>maven-bundle-plugin</artifactId>
++        <extensions>true</extensions>
++      </plugin>
+     </plugins>
+   </build>
+   <dependencies>

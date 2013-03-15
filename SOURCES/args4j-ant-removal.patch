@@ -1,0 +1,17 @@
+diff -Naur args4j-2.0.16.orig/args4j-tools/pom.xml args4j-2.0.16/args4j-tools/pom.xml
+--- args4j-2.0.16.orig/args4j-tools/pom.xml	2011-05-25 12:46:31.050860242 +0200
++++ args4j-2.0.16/args4j-tools/pom.xml	2011-05-25 12:46:43.482443326 +0200
+@@ -38,11 +38,11 @@
+     </plugins>
+   </build>
+   <dependencies>
+-    <dependency>
++    <!--dependency>
+       <groupId>ant</groupId>
+       <artifactId>ant</artifactId>
+       <version>1.5</version>
+-    </dependency>
++    </dependency-->
+     <dependency>
+       <groupId>args4j</groupId>
+       <artifactId>args4j</artifactId>

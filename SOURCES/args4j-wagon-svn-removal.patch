@@ -1,0 +1,19 @@
+diff -Naur args4j-2.0.16.orig/pom.xml args4j-2.0.16/pom.xml
+--- args4j-2.0.16.orig/pom.xml	2009-09-04 02:27:10.000000000 +0200
++++ args4j-2.0.16/pom.xml	2011-05-24 13:58:15.362209221 +0200
+@@ -67,13 +67,13 @@
+         </configuration>
+       </plugin>
+     </plugins>
+-    <extensions>
++    <!--extensions>
+       <extension>
+         <groupId>org.jvnet.wagon-svn</groupId>
+         <artifactId>wagon-svn</artifactId>
+         <version>1.8</version>
+       </extension>
+-    </extensions>
++    </extensions-->
+   </build>
+   <reporting>
+     <plugins>
